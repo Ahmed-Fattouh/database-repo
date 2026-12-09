@@ -1,17 +1,19 @@
-namespace ResaleTrust.Buyer
+using resaletrust.buyer;
+
+namespace resaletrust.buyer
 {
-    internal static class Program
+    internal static class program
     {
         /// <summary>
-        ///  The main entry point for the application.
+        ///  the main entry point for the application.
         /// </summary>
-        [STAThread]
-        static void Main()
+        [stathread]
+        static void main()
         {
-            // To customize application configuration such as set high DPI settings or default font,
+            // to customize application configuration such as set high dpi settings or default font,
             // see https://aka.ms/applicationconfiguration.
-            ApplicationConfiguration.Initialize();
-            Application.Run(new LoginForm());
+            applicationconfiguration.initialize();
+            application.run(new loginform());
         }
     }
 }
