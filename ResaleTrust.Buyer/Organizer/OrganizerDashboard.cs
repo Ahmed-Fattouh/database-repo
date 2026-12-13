@@ -2,7 +2,7 @@ namespace ResaleTrust.Buyer.Organizer
 {
     public partial class OrganizerDashboard : Form
     {
-        int organizerId;     // the logged-in organizer's UserID
+        int organizerId;
         string organizerName;
 
         public OrganizerDashboard(int id, string name)
@@ -13,45 +13,58 @@ namespace ResaleTrust.Buyer.Organizer
             lblWelcome.Text = "Welcome, " + organizerName;
         }
 
-        // The forms for the 8 functions will be opened from these buttons, one by one.
         private void btnCreateEvent_Click(object? sender, EventArgs e)
         {
-            MessageBox.Show("Create event: coming next");
+            FrmCreateEvent f = new FrmCreateEvent(organizerId);
+            f.ShowDialog();
         }
 
         private void btnTiers_Click(object? sender, EventArgs e)
         {
-            MessageBox.Show("Ticket tiers: coming next");
+            FrmDefineTiers f = new FrmDefineTiers(organizerId);
+            f.ShowDialog();
         }
 
         private void btnSchedule_Click(object? sender, EventArgs e)
         {
-            MessageBox.Show("Update schedule: coming next");
+            FrmUpdateSchedule f = new FrmUpdateSchedule(organizerId);
+            f.ShowDialog();
         }
 
         private void btnPromo_Click(object? sender, EventArgs e)
         {
-            MessageBox.Show("Promo codes: coming next");
+            FrmPromoCodes f = new FrmPromoCodes(organizerId);
+            f.ShowDialog();
         }
 
         private void btnCancelEvent_Click(object? sender, EventArgs e)
         {
-            MessageBox.Show("Cancel event: coming next");
+            FrmCancelEvent f = new FrmCancelEvent(organizerId);
+            f.ShowDialog();
         }
 
         private void btnReviews_Click(object? sender, EventArgs e)
         {
-            MessageBox.Show("Event reviews: coming next");
+            FrmViewReviews f = new FrmViewReviews(organizerId);
+            f.ShowDialog();
         }
 
         private void btnAnalytics_Click(object? sender, EventArgs e)
         {
-            MessageBox.Show("Sales analytics: coming next");
+            FrmSalesReport f = new FrmSalesReport(organizerId);
+            f.ShowDialog();
+        }
+
+        private void btnChangePassword_Click(object? sender, EventArgs e)
+        {
+            FrmChangePassword f = new FrmChangePassword(organizerId);
+            f.ShowDialog();
         }
 
         private void btnLogout_Click(object? sender, EventArgs e)
         {
-            Close();   // goes back to the login form
+            // Close bt2fel el dashboard w nergaa3 le shashet el login
+            Close();
         }
     }
 }

@@ -3,14 +3,13 @@ using System.Data;
 
 namespace ResaleTrust.Buyer.Organizer
 {
-    // Same idea as DBManager in Lab 4: one class talks to SQL Server.
-    // The connection string comes from Database.cs, so there is only ONE place to change it.
     public class OrganizerDBManager
     {
         SqlConnection myConnection;
 
         public OrganizerDBManager()
         {
+            // el connection string gaya mn Database.cs fa mafesh 8er makan wa7ed ne3'ayar feh
             myConnection = Database.GetConnection();
             try
             {
@@ -22,7 +21,7 @@ namespace ResaleTrust.Buyer.Organizer
             }
         }
 
-        // INSERT, UPDATE, DELETE: returns the number of rows affected (0 = failed)
+        // lel INSERT / UPDATE / DELETE: bterga3 3add el sofouf elly et3'ayaret, w law rga3at 0 yb2a el amr fashal
         public int ExecuteNonQuery(string query)
         {
             try
@@ -37,7 +36,7 @@ namespace ResaleTrust.Buyer.Organizer
             }
         }
 
-        // SELECT that returns a table: returns a DataTable, or null if no rows
+        // lel SELECT elly bterga3 gadwal: bterga3 DataTable, aw null law mafesh ay sofouf
         public DataTable? ExecuteReader(string query)
         {
             try
@@ -64,7 +63,7 @@ namespace ResaleTrust.Buyer.Organizer
             }
         }
 
-        // SELECT that returns ONE value (like COUNT): you must cast it
+        // lel SELECT elly bterga3 value wa7da bas zay COUNT
         public object? ExecuteScalar(string query)
         {
             try
