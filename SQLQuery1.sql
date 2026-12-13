@@ -3,6 +3,10 @@
 -- ============================================================================
 
 -- 1. USER
+CREATE DATABASE ResaleTrust;
+GO
+USE ResaleTrust;
+GO
 CREATE TABLE users (
     UserID INT IDENTITY(1,1) PRIMARY KEY,
     Email NVARCHAR(255) NOT NULL UNIQUE,

@@ -1,3 +1,4 @@
 <Solution>
+  <Project Path="../resaletryst.Admin/resaletryst.Admin.csproj" Id="dc95b6ac-3ce3-4038-b7db-e1421da2bf79" />
   <Project Path="ResaleTrust.Buyer.csproj" />
 </Solution>
